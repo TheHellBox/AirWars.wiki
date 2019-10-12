@@ -1,15 +1,15 @@
-# AirWars_RoundEnd (winners)
+### AirWars_RoundEnd (winners)
 
-# AirWars_TeamCreated (player, team)
+### AirWars_TeamCreated (player, team)
 
-# AirWars_PlayerJoinedTeam (player, team)
+### AirWars_PlayerJoinedTeam (player, team)
 
-# AirWars_PlayerRoundStart ()
+### AirWars_PlayerRoundStart ()
 
-# AirWars_ShipsSpawned ()
+### AirWars_ShipsSpawned ()
 
-# AirWars_ShipCreated (id)
+### AirWars_ShipCreated (id)
 
-# AirWars_BulletHit (ent, bullet)
+### AirWars_BulletHit (ent, bullet)
 
-# AirWars_PlayerChangedShip (player, ship)
+### AirWars_PlayerChangedShip (player, ship)
